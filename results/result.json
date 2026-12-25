@@ -1,0 +1,17 @@
+{
+ "name": "uab_jan",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.325,
+ "chance": 0.027,
+ "first10_loss": 1.07509,
+ "last10_loss": 0.10367,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:57",
+ "notes": "JAN (Long et al. 2017): CE + 1.0 joint MMD over (bottleneck features, softmax) with product kernels; source 26716 labelled, target 26716 unlabelled corrupted, test 6699; 3000 steps, source-only reference with the same budget; seed 777"
+}
